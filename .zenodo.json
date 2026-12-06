@@ -1,0 +1,31 @@
+{
+  "title": "piRNAiBuilder: the first version of the piRNAi app (superseded by piRNAi)",
+  "upload_type": "software",
+  "description": "<p>The first version (2020) of the Shiny app that designs synthetic guide piRNAs for piRNA interference (piRNAi) in <i>C. elegans</i> and <i>C. briggsae</i>, with its BLAST-based database of target sequences. It is cited in the Code availability section of Priyadarshini et al. 2022, Nature Methods 19:187-194, and is superseded by the piRNAi app (https://github.com/christianfj/piRNAi), whose database was made with an exhaustive Hamming-distance search. Developed by Amhed M. Vargas-Velazquez in the Fr&oslash;kj&aelig;r-Jensen laboratory (KAUST); archived unchanged, with a README, by Christian Fr&oslash;kj&aelig;r-Jensen.</p>",
+  "creators": [
+    {
+      "name": "Vargas-Velazquez, Amhed M.",
+      "affiliation": "King Abdullah University of Science and Technology (KAUST)"
+    },
+    {
+      "name": "Frøkjær-Jensen, Christian",
+      "affiliation": "King Abdullah University of Science and Technology (KAUST)"
+    }
+  ],
+  "license": "GPL-3.0-only",
+  "keywords": [
+    "C. elegans",
+    "piRNA",
+    "piRNAi",
+    "gene silencing",
+    "transgene design"
+  ],
+  "related_identifiers": [
+    {
+      "relation": "isSupplementTo",
+      "identifier": "10.1038/s41592-021-01369-z",
+      "scheme": "doi",
+      "resource_type": "publication-article"
+    }
+  ]
+}
