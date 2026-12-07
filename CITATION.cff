@@ -13,6 +13,14 @@ authors:
     email: "christianfj@gmail.com"
 license: GPL-3.0-only
 repository-code: "https://github.com/christianfj/piRNAiBuilder"
+doi: 10.5281/zenodo.24916145
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24916146
+    description: "Version 1.0.0"
+  - type: doi
+    value: 10.5281/zenodo.24916145
+    description: "All versions (always the latest)"
 abstract: >-
   The first version (2020) of the Shiny app that designs synthetic guide piRNAs for piRNA interference (piRNAi) in C. elegans and C. briggsae, with its BLAST-based database. Cited in the Code availability section of Priyadarshini et al. 2022. Superseded by the piRNAi app, which has a more exact database.
 preferred-citation:
